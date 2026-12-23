@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**IliassBik/IliassBik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Iliass Bikikre 👋
 
-Here are some ideas to get you started:
+**Data Engineer | Technical Data Consultant**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design and build reliable data solutions, bridging business requirements and technical implementation.
+
+## About me
+
+- IT Consultant & Data Engineer at Scal-e since 2023.
+- Experienced in data integration, data modeling and SQL optimization.
+- Focused on reliable, maintainable and business-driven data solutions.
+
+## Technical expertise
+
+| Domain | Skills |
+| --- | --- |
+| Languages & Databases | SQL, MySQL, PHP |
+| Data Engineering | ETL/ELT, Data Integration, Data Modeling |
+| Integration | REST APIs, Web Services, Data Pipelines |
+| Data Management | Data Quality, Datamarts, SQL Optimization |
+| Business Domains | CDP, CRM, Marketing Data, Loyalty Programs |
+
+## Learning roadmap
+
+- Python & PostgreSQL
+- Docker & Apache Airflow
+- dbt & CI/CD
+- Apache Spark & Kafka
+
+## Personal projects
+
+Currently building a personal Data Engineering portfolio focused on public datasets, modern data architectures and reproducible pipelines.
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/iliass-bikikre)
